@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+.body1{
+    background-image: url(Back.jpg);
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+}
+
+.Header{
+    background-color: gainsboro;
+    display: flex;
+    justify-content: space-between;
+}
+
+.Profile{
+    display: flex;
+}
+
+.navigate{
+    display: flex;
+}
+
+nav{
+    text-align: none;
+}
+
+nav ul{
+    display: inline-flex;
+    
+}
+
+nav ul li{
+    padding: 10px;
+    display: flex;
+ 
+}
+
+.user{
+    height: 70px;
+    margin-top: 5px;
+}
+
+a{
+    font-size: 50px;
+    font-family: 'Courier New', Courier, monospace;
+    margin-top: 10px;
+    color: black;
+}
+
+a:hover{
+    color: darkgreen;
+    transform: scale(1.1);
+    transition: 0.5s ease-in-out;
+}
+
+.p1{
+    font-size: 25px;
+    margin-top: 23px;
+    padding: 5px;
+    font-family: Serif; 
+}
